@@ -1,4 +1,4 @@
-#  
+#  rivals underground Scripts offers the most advanced rivals Script, with custom skins and auto-upgrade. Perfect for dominating any match.
 
 
 
